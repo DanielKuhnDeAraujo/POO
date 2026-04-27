@@ -5,12 +5,16 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.Drawing;
+using System.Net.Http.Headers;
 namespace POO
 {
     internal class ApresentacaoForm: Form
     {
-        Label titulo01 = new Label();
+        PictureBox img =new PictureBox();
         Label titulo02 = new Label();
+        Label txtAno = new Label();
+        Label txtModelo = new Label();
+        Label txtVelocidade = new Label();
         Automovel obj01 =new Automovel();
         //Objeto 
         Button btobj01 = new Button();
@@ -20,26 +24,41 @@ namespace POO
             this.Text = string.Empty;
             this.Size = new Size(500,500);
 
-
-            titulo01.Text = "Bem vindo á Apresentação de elementos em classe";
-            titulo01.Font = new Font("Arial",16);
-            titulo01.AutoSize = true;//ajustar no tamanho
-            titulo01.Location = new Point(100, 100);
-
+            //BOTÃO
             btobj01.Text = " Clicar ";
-            btobj01.Location = new Point(100, 200);
+            btobj01.Location = new Point(100, 50);
             btobj01.Click += clicar;
+            //CARRO
             //adcionar a MARCA
-            obj01.Marca = "Ford";
-            titulo02.Text = obj01.Marca;
-            titulo02.Font = new Font("Arial", 16);
-            titulo02.Location = new Point(50, 50);
+            obj01.Marca =("Ford");
+            obj01.Ano = 2025;
+            obj01.Modelo = "SL.a";
+            obj01.Velocidade = "300km/h (mínimo)";
+
+            titulo02.Text = "Marca : " + obj01.Marca;
+            txtAno.Text = "Ano :" + obj01.Ano;
+            txtModelo.Text = "Modelo :" + obj01.Modelo;
+            txtVelocidade.Text = "Velocidade :" + obj01.Velocidade;
+
+            titulo02.Location = new Point(100, 100);
+            txtAno.Location = new Point(100, 150);
+            txtModelo.Location = new Point(100, 200);
+            txtVelocidade.Location = new Point(100, 250);
+            
+
+
+            //COLOCAR IMAGEM
+            img.Image = Image.FromFile(@"C:\Users\LabInfo\Downloads\xibilirim\POO\POO\img\frod.png");
+            img.SizeMode = PictureBoxSizeMode.AutoSize;
+            img.Width = 200;
+            img.Height = 200;
+            this.img.Location = new Point(200, 200);
+
             //fazer o elemento exibir no form
-            Control[] elementos = { titulo01, titulo02 , btobj01};
-            this.Controls.AddRange(elementos);  
+            Control[] elementos = { img, titulo02, txtAno, txtModelo, txtVelocidade, btobj01, };
+            this.Controls.AddRange(elementos);
             //this.Controls.Add(titulo01);
             //this.Controls.Add(titulo02);
-            
         }
         //metodo de evento 
         private void clicar(object sender, EventArgs e)
