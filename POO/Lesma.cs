@@ -10,11 +10,15 @@ namespace POO
     internal class Lesma : Animal
     {
         
-        public Lesma(string nome , Image foto , int idade ) 
+        public Lesma(string nome , Image foto , float idade ) 
         {
-           this.Nome = nome;
-           this.Foto = foto; 
-           this.Idade = idade;
+
+            this.Nome = nome;
+            this.Foto = foto; 
+            this.Idade = idade;
+            Especie = "Lesma";
+            ExpecVida = "1 a 3 anos";
+            Descricao = "Gastrópodes com concha encontrados em uma ampla variedade de habitats";
         }
         public override string getSom()
         {

@@ -11,7 +11,7 @@ namespace POO
     internal class Animal
     {
         public string Especie {get;set;}
-        public int Idade { get;set;}
+        public float Idade { get;set;}
         public string ExpecVida { get; set; }
         public Image Foto { get; set; }
         public string Nome { get; set; }
