@@ -53,6 +53,8 @@
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Automovel.cs" />
+    <Compile Include="Cavalo.cs" />
+    <Compile Include="Cobra.cs" />
     <Compile Include="Lesma.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
@@ -73,6 +75,11 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="img\frod.png" />
+    <None Include="Resources\Maria.jpg" />
+    <None Include="Resources\jeffinho.jpg" />
+    <None Include="Resources\Salazar.jpg" />
+    <None Include="Resources\julite.jpg" />
+    <None Include="Resources\juliet.bmp" />
     <None Include="Resources\gary.jpg" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
